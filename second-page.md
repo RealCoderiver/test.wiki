@@ -1,2 +1,2 @@
 test
-(link)[another page]
+[link](another-page)
